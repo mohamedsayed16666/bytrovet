@@ -88,10 +88,12 @@ input[type=number]{width:100%;min-height:50px;font:700 1.3rem Cairo;padding:6px 
 @media(max-width:800px){.cgrid{grid-template-columns:1fr}}
 footer{padding:24px 0;background:var(--bg2);color:var(--mu);font-size:.9rem;text-align:center}
 .wa{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;background:#128c7e;color:#fff;border-radius:99px;min-height:52px;padding:8px 20px;font-weight:800;display:flex;align-items:center;gap:8px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.top{background:var(--red-d);color:#fff;font-weight:700;font-size:.92rem;text-align:center;padding:6px 12px}.top a{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div class="top">للطلب والاستفسار عبر واتساب: <a href="https://wa.me/201112227896" target="_blank" rel="noopener"><bdi dir="ltr">01112227896</bdi></a></div>
 <header>
 <div class="wrap nav">
 <a class="logo" href="#home" aria-label="بايتروفيت — الرئيسية">
@@ -160,14 +162,14 @@ footer{padding:24px 0;background:var(--bg2);color:var(--mu);font-size:.9rem;text
 <label for="fm">تفاصيل الطلب</label><textarea id="fm" rows="3" placeholder="عدد الكتاكيت، المنتجات المطلوبة، المحافظة..."></textarea>
 <button class="btn" id="fs">إرسال الطلب عبر واتساب</button></div>
 <div class="perks"><div>✓ توريد مباشر للمزارع والعيادات البيطرية</div><div>✓ استشارة بيطرية متخصصة</div><div>✓ أسعار واضحة وبرامج جاهزة</div>
-<div>الهاتف: <bdi>[أضف رقم الهاتف]</bdi></div></div>
+<div>الهاتف وواتساب: <a href="tel:+201112227896"><bdi dir="ltr">01112227896</bdi></a></div></div>
 </div></div></section>
 </main>
-<footer><div class="wrap">© <bdi>2026</bdi> بايتروفيت للأدوية البيطرية — جميع الحقوق محفوظة. الأسعار بالجنيه المصري وقابلة للتغيير.</div></footer>
+<footer><div class="wrap">© <bdi>2026</bdi> بايتروفيت للأدوية البيطرية — جميع الحقوق محفوظة. الأسعار بالجنيه المصري وقابلة للتغيير.<br>واتساب وهاتف الشركة: <a href="https://wa.me/201112227896" target="_blank" rel="noopener"><bdi dir="ltr">01112227896</bdi></a></div></footer>
 <button class="wa" data-wa="مرحباً، أرغب في الاستفسار عن منتجات بايتروفيت." aria-label="تواصل عبر واتساب">💬 واتساب</button>
 
 <script>
-const WA="";/* أضف رقم واتساب بصيغة دولية بدون +، مثال: 201XXXXXXXXX */
+const WA="201112227896";
 const wa=t=>window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank","noopener");
 document.addEventListener("click",e=>{const b=e.target.closest("[data-wa]");if(b)wa(b.dataset.wa)});
 const bg=document.getElementById("bg"),nv=document.getElementById("nv");
