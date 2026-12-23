@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بايتروفيت | Bytrovet — حلول دوائية بيطرية لمزارع الدواجن</title>
+<meta name="description" content="بايتروفيت: شركة أدوية بيطرية مصرية متخصصة في أدوية الدواجن للمزارع التجارية. كرتونة الدورة المتكاملة لـ 1000 كتكوت بـ 8,700 جنيه، وكتالوج منتجات وحاسبة تكلفة.">
+<meta name="claude:search" content="موقع تعريفي تفاعلي لشركة بايتروفيت للأدوية البيطرية في مصر. يعرض كرتونة الدورة المتكاملة لـ 1000 كتكوت، وحاسبة تكلفة البرنامج، وكتالوج منتجات دواجن قابل للفلترة مع طلب عبر واتساب. بتصميم أحمر وأبيض طبي، شبيه بمواقع شركات الأدوية B2B.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#C8102E;--red-d:#9f0c24;--bg:#fff;--bg2:#F8FAFC;--tx:#1E293B;--mu:#475569;--bd:#e2e8f0;--card:#fff;--gr:#047857;--gold:#8a6414;--goldbg:#fdf3d8;--r:14px}
+@media(prefers-color-scheme:dark){:root{--red:#ef4a63;--red-d:#C8102E;--bg:#0f172a;--bg2:#162033;--tx:#e8edf5;--mu:#a7b3c6;--bd:#2a3a55;--card:#1a2740;--gr:#34d399;--gold:#f2c75c;--goldbg:#3a2f12}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:Cairo,Tajawal,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.8;font-size:17px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:20px}
+section{padding-block:64px}
+h1,h2,h3{line-height:1.4;margin:0}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800}
+.sub{color:var(--mu);margin:8px 0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 24px;border-radius:10px;font:700 1rem Cairo,sans-serif;cursor:pointer;border:2px solid var(--red);background:var(--red);color:#fff;transition:.2s}
+.btn:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn.o{background:transparent;color:var(--red)}
+.btn.o:hover{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--bd)}
+.nav{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem}
+.logo small{display:block;font:600 .7rem Cairo;color:var(--mu);letter-spacing:0}
+.links{display:flex;gap:18px;margin-inline-start:auto;font-weight:600;font-size:.95rem}
+.links a{padding:8px 4px;color:var(--mu)}.links a:hover{color:var(--red)}
+.burger{display:none;margin-inline-start:auto;background:none;border:1px solid var(--bd);color:var(--tx);border-radius:8px;width:46px;height:46px;font-size:1.3rem;cursor:pointer}
+@media(max-width:960px){.burger{display:block}.links{display:none;position:absolute;inset-inline:0;top:68px;background:var(--bg);flex-direction:column;padding:12px 20px;border-bottom:1px solid var(--bd);gap:0}.links.open{display:flex}.nav>.btn{display:none}}
+.hero{background:linear-gradient(160deg,var(--bg2),var(--bg));padding-block:72px 40px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset-inline-start:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(var(--red),transparent 70%);opacity:.12}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);font-weight:800;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{max-width:720px;color:var(--mu);font-size:1.1rem;margin:16px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:48px}
+.metric{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:16px 18px;display:flex;gap:12px;align-items:center;font-weight:700}
+.metric i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-style:normal;font-size:1rem}
+.flag{background:var(--bg2)}
+.box{display:grid;grid-template-columns:1.2fr 1fr;border:2px solid var(--red);border-radius:20px;overflow:hidden;background:var(--card);box-shadow:0 12px 40px rgba(200,16,46,.12)}
+.box .l{padding:36px}
+.box .r{background:var(--red);color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:center;gap:10px;text-align:center}
+.tag{display:inline-block;background:var(--goldbg);color:var(--gold);font-weight:700;border-radius:99px;padding:2px 14px;font-size:.9rem;margin-bottom:10px}
+.price{font-size:clamp(2.4rem,6vw,3.6rem);font-weight:800;line-height:1.2}
+.price small{font-size:1rem;font-weight:600}
+.badge{background:#fff;color:#065f46;border-radius:12px;padding:10px 14px;font-weight:800}
+.box ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px}
+.box li:before{content:"✓";color:var(--gr);font-weight:800;margin-inline-end:8px}
+.box .btn.w{background:#fff;color:var(--red);border-color:#fff;margin-top:6px}
+@media(max-width:800px){.box{grid-template-columns:1fr}.box .l,.box .r{padding:24px}}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:26px}
+label{font-weight:700;display:block;margin-bottom:8px}
+input[type=number]{width:100%;min-height:50px;font:700 1.3rem Cairo;padding:6px 14px;border:2px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{min-height:44px;padding:6px 18px;border-radius:99px;border:2px solid var(--bd);background:var(--bg);color:var(--tx);font:700 .95rem Cairo;cursor:pointer}
+.chip[aria-pressed=true],.chip:hover{border-color:var(--red);color:var(--red)}
+.chip[aria-pressed=true]{background:var(--red);color:#fff}
+.err{color:var(--red);font-weight:600;min-height:1.6em;margin:8px 0 0}
+.res{display:grid;gap:12px}
+.res div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1px dashed var(--bd)}
+.res b{font-size:1.5rem;color:var(--gr)}
+.res .big b{font-size:2rem;color:var(--red)}
+@media(max-width:800px){.calc{grid-template-columns:1fr}}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:8px;border-top:4px solid var(--red)}
+.card h3{font-size:1.1rem;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.imp{font-size:.72rem;background:var(--goldbg);color:var(--gold);border-radius:6px;padding:0 8px;white-space:nowrap;font-weight:700}
+.ph{aspect-ratio:1;border-radius:10px;overflow:hidden;background:#f1f5f9;margin-bottom:4px}.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;display:block}
+.card p{margin:0;color:var(--mu);font-size:.95rem}
+.meta{display:flex;justify-content:space-between;font-size:.88rem;color:var(--mu);border-top:1px solid var(--bd);padding-top:8px;margin-top:auto}
+.card .pr{font-size:1.25rem;font-weight:800;color:var(--red)}
+.card .btn{min-height:44px;padding:6px 14px;font-size:.92rem}
+.contact{background:var(--red);color:#fff}
+.contact .sub{color:#ffe4e8}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.contact .panel{background:#fff;color:#1E293B}
+.contact label{color:#1E293B}
+.contact input,.contact textarea{width:100%;min-height:46px;font:600 1rem Cairo;padding:8px 12px;border:2px solid #e2e8f0;border-radius:10px;margin-bottom:12px;background:#fff;color:#1E293B}
+.perks{display:grid;gap:14px;align-content:center;font-weight:700;font-size:1.1rem}
+@media(max-width:800px){.cgrid{grid-template-columns:1fr}}
+footer{padding:24px 0;background:var(--bg2);color:var(--mu);font-size:.9rem;text-align:center}
+.wa{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;background:#128c7e;color:#fff;border-radius:99px;min-height:52px;padding:8px 20px;font-weight:800;display:flex;align-items:center;gap:8px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.top{background:var(--red-d);color:#fff;font-weight:700;font-size:.92rem;text-align:center;padding:6px 12px}.top a{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="top">للطلب والاستفسار عبر واتساب: <a href="https://wa.me/201112227896" target="_blank" rel="noopener"><bdi dir="ltr">01112227896</bdi></a></div>
+<header>
+<div class="wrap nav">
+<a class="logo" href="#home" aria-label="بايتروفيت — الرئيسية">
+<svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="12" fill="#C8102E"/><path d="M15 33c0-6 3-9 7-10 0-3 1-5 3-6-1-3 0-5 2-6 1 2 3 2 4 3 1-1 3-1 4 0-1 1-1 2-2 3 2 1 3 3 2 6-1 3-3 4-6 4l1 6h-4l-1-5c-3 1-5 3-5 5z" fill="#fff"/><circle cx="29.5" cy="17" r="1.1" fill="#C8102E"/><path d="M36 17l5 1.5-5 1.5z" fill="#fff"/></svg>
+<span>بايتروفيت | Bytrovet<small>Veterinary Pharma · Poultry Solutions</small></span></a>
+<button class="burger" id="bg" aria-label="القائمة" aria-expanded="false">☰</button>
+<nav class="links" id="nv" aria-label="التنقل الرئيسي">
+<a href="#home">الرئيسية</a><a href="#box">كرتونة الدورة</a><a href="#catalog">دليل المنتجات</a><a href="#calc">حاسبة تكلفة الدورة</a><a href="#contact">الدعم الفني والتوريد</a></nav>
+<a class="btn" href="#contact">اطلب توريد لمزرعتك</a>
+</div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<h1>حلول دوائية بيطرية بمعايير قياسية.. <em>لحماية رأس مالك</em> وتحسين معامل التحويل.</h1>
+<p>تركيبات دوائية عالية النقاء والذوبانية مصممة خصيصاً لمتطلبات مزارع التسمين والبياض التجارية في مصر.</p>
+<div class="cta"><a class="btn" href="#box">اكتشف كرتونة الدورة المتكاملة</a><a class="btn o" href="#catalog">تصفح كتالوج المنتجات</a></div>
+<div class="metrics">
+<div class="metric"><i>✓</i>تغطية شاملة لـ <bdi>1000</bdi> طائر</div>
+<div class="metric"><i>⚗</i>تركيبات عالية الامتصاص</div>
+<div class="metric"><i>☤</i>دعم فني بيطري متخصص</div>
+<div class="metric"><i>⇄</i>توريد مباشر للمزارع والعيادات</div>
+</div></div></section>
+
+<section class="flag" id="box"><div class="wrap">
+<h2>المنتج الرائد: كرتونة الدورة المتكاملة</h2>
+<p class="sub">برنامج واحد، تكلفة معروفة مسبقاً، وتغطية كاملة من اليوم الأول حتى البيع.</p>
+<div class="box">
+<div class="l"><span class="tag">Full Cycle Box</span>
+<h3 style="font-size:1.6rem">كرتونة الدورة المتكاملة</h3>
+<ul><li>تكفي <bdi>1,000</bdi> كتكوت من عمر يوم وحتى البيع</li><li>تحضين ووقاية</li><li>رفع مناعة</li><li>منشطات نمو</li></ul></div>
+<div class="r"><div class="price"><bdi>8,700</bdi> <small>جنيه مصري</small></div>
+<div class="badge">تكلفة البرنامج بالكامل = <bdi>8.70</bdi> جنيه فقط للكتكوت الواحد طوال الدورة!</div>
+<button class="btn w" data-wa="أرغب في طلب كرتونة الدورة المتكاملة (8,700 جنيه لكل 1000 كتكوت) لمزرعتي.">اطلب كرتونة الدورة لمزرعتك الآن</button></div>
+</div></div></section>
+
+<section id="calc"><div class="wrap">
+<h2>حاسبة تكلفة البرنامج لمزرعتك</h2>
+<p class="sub">أدخل عدد الكتاكيت في العنبر واعرف عدد الكراتين وإجمالي التكلفة فوراً.</p>
+<div class="calc">
+<div class="panel"><label for="n">عدد الكتاكيت في العنبر (الحد الأدنى <bdi>1,000</bdi>)</label>
+<input type="number" id="n" min="1000" step="100" value="3000" inputmode="numeric">
+<div class="chips" role="group" aria-label="اختيار سريع">
+<button class="chip" data-v="3000">3,000</button><button class="chip" data-v="5000">5,000</button><button class="chip" data-v="10000">10,000</button></div>
+<p class="err" id="er" role="alert"></p></div>
+<div class="panel res" aria-live="polite">
+<div><span>عدد كراتين الدورة المطلوبة</span><b id="rb">—</b></div>
+<div class="big"><span>إجمالي التكلفة (جنيه مصري)</span><b id="rt">—</b></div>
+<div><span>متوسط التكلفة للكتكوت الواحد</span><b id="rc">—</b></div>
+<button class="btn" id="rw">إرسال هذا التقدير لطلب التوريد عبر واتساب</button></div>
+</div></div></section>
+
+<section class="flag" id="catalog"><div class="wrap">
+<h2>دليل المنتجات</h2>
+<p class="sub">أدوية ومكملات بيطرية للدواجن، مع العبوة وجرعة الاستخدام لكل منتج.</p>
+<div class="filters" id="fl" role="group" aria-label="فلترة حسب التصنيف"></div>
+<div class="grid" id="gr"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>الدعم الفني والتوريد</h2>
+<p class="sub">أرسل بيانات مزرعتك وسيتواصل معك فريقنا لتجهيز طلب التوريد.</p>
+<div class="cgrid">
+<div class="panel"><label for="fn">اسم المزرعة / العيادة</label><input id="fn" autocomplete="organization">
+<label for="fp">رقم الهاتف</label><input id="fp" type="tel" autocomplete="tel" dir="ltr" style="text-align:start">
+<label for="fm">تفاصيل الطلب</label><textarea id="fm" rows="3" placeholder="عدد الكتاكيت، المنتجات المطلوبة، المحافظة..."></textarea>
+<button class="btn" id="fs">إرسال الطلب عبر واتساب</button></div>
+<div class="perks"><div>✓ توريد مباشر للمزارع والعيادات البيطرية</div><div>✓ استشارة بيطرية متخصصة</div><div>✓ أسعار واضحة وبرامج جاهزة</div>
+<div>الهاتف وواتساب: <a href="tel:+201112227896"><bdi dir="ltr">01112227896</bdi></a></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© <bdi>2026</bdi> بايتروفيت للأدوية البيطرية — جميع الحقوق محفوظة. الأسعار بالجنيه المصري وقابلة للتغيير.<br>واتساب وهاتف الشركة: <a href="https://wa.me/201112227896" target="_blank" rel="noopener"><bdi dir="ltr">01112227896</bdi></a></div></footer>
+<button class="wa" data-wa="مرحباً، أرغب في الاستفسار عن منتجات بايتروفيت." aria-label="تواصل عبر واتساب">💬 واتساب</button>
+
+<script>
+const WA="201112227896";
+const wa=t=>window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank","noopener");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-wa]");if(b)wa(b.dataset.wa)});
+const bg=document.getElementById("bg"),nv=document.getElementById("nv");
+bg.onclick=()=>{const o=nv.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+nv.onclick=e=>{if(e.target.tagName==="A"){nv.classList.remove("open");bg.setAttribute("aria-expanded","false")}};
+const f=x=>new Intl.NumberFormat("ar-EG",{numberingSystem:"latn",maximumFractionDigits:2}).format(x);
+/* حاسبة */
+const n=document.getElementById("n"),er=document.getElementById("er"),PK=8700;let est="";
+function calc(){const v=parseInt(n.value,10);
+document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",String(+c.dataset.v===v)));
+if(!v||v<1000){er.textContent="الحد الأدنى للحساب هو 1,000 كتكوت.";["rb","rt","rc"].forEach(i=>document.getElementById(i).textContent="—");est="";return}
+er.textContent="";const k=Math.ceil(v/1000),t=k*PK,c=t/v;
+rb.textContent=f(k);rt.textContent=f(t);rc.textContent=f(c);
+est=`أرغب في توريد كراتين الدورة المتكاملة:\nعدد الكتاكيت: ${f(v)}\nعدد الكراتين: ${f(k)}\nالإجمالي: ${f(t)} جنيه\nمتوسط التكلفة للكتكوت: ${f(c)} جنيه`}
+n.oninput=calc;
+document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{n.value=c.dataset.v;calc()});
+document.getElementById("rw").onclick=()=>{calc();if(est)wa(est)};
+calc();
+/* كتالوج: [الاسم، السعر، العبوة، الوصف، الجرعة، التصنيف، مستورد] */
+const CATS={ab:"مضادات حيوية",av:"مضادات فيروسية وكوكس",im:"مناعة ومنشطات نمو",vt:"فيتامينات ومعادن",dt:"الكبد والكلى والسموم"};
+const P=[
+["فوسفوسين",880,"250 جم","فوسفوميسين 25% — مضاد حيوي واسع المدى","0.5–1 جم/لتر","ab",1],
+["سيبروكيور",990,"500 جم","سيبروفلوكساسين 20% — معوي وتنفسي","0.5 جم/لتر","ab",1,"cipro-cure.jpg"],
+["لينكوسبكتينو",1490,"150 جم","لينكومايسين + سبكتينوميسين","0.5 جم/لتر","ab",1,"lincospectino.jpg"],
+["تلمي بالم",590,"250 مل","تيلميكوسين 23% — ميكوبلازما وتنفسي","0.5 مل/لتر","ab",1],
+["إنروفلوكس 10%",590,"500 مل","إنروفلوكساسين — معوي وتنفسي","1 مل/لتر كل 12 ساعة × 3 أيام","ab",1],
+["أموكسي 20%",1250,"1 كجم","أموكسيسيلين 20%","1 جم/لتر","ab",1],
+["كولي ستوب",1100,"1 لتر","مضاد معوي للكلوستريديا","1 مل/لتر","ab"],
+["أفيرال هيرب",1750,"500 مل","مضاد فيروسي عشبي","0.25–0.5 مل/لتر","av"],
+["فري كوكس",950,"1 لتر","مضاد كوكسيديا «Triple Power»","1 مل/لتر","av"],
+["بايترول",960,"1 كجم","مضاد كوكسيديا (أمبروليوم)","1 جم/لتر","av"],
+["ليمفوبان",1250,"1 لتر","منشط مناعة","1 مل/لتر","im",0,"lymphopan.jpg"],
+["ماكس تروفي",800,"1 كجم","محفز نمو وشهية، يحسن معامل التحويل","0.5–1 جم/لتر","im"],
+["بايروتيكت",800,"1 كجم","مخفف الإجهاد الحراري (مستخلص عرق السوس)","1 جم/لتر","im"],
+["منتو برايت",450,"500 مل","زيوت عشبية لإفرازات الجهاز التنفسي","0.5 مل/لتر","im",0,"mento-bright.jpg"],
+["أمينو فورت",780,"1 لتر","أحماض أمينية مركزة","1 مل/لتر","vt"],
+["هـ. سيلين",790,"1 لتر","فيتامين E + سيلينيوم + زنك + فيتامين C","1 مل/لتر","vt",0,"e-selen.jpg"],
+["ك. ڤيتون",485,"1 لتر","فيتامين K3 لحالات النزيف (كوكسيديا، جمبورو)","1 مل/لتر","vt"],
+["فيتامين أد3هـ",550,"1 لتر","AD3E عالي التركيز","0.5 مل/لتر","vt"],
+["باتروفوس",350,"1 لتر","معادن مخلبية","1 مل/لتر","vt"],
+["بيكولين فورت",385,"1 لتر","فيتامينات B وK + كولين","0.5–1 مل/لتر","vt"],
+["باروديكس",950,"1 لتر","رابط سموم حيوي ومنشط للكبد","0.5–1 مل/لتر","dt",0,"parodix.jpg"],
+["رينوبيور",490,"1 كجم","مدر للتخلص من رواسب الكلى","1 جم/لتر","dt"],
+["هيباتون",520,"1 لتر","مقوٍّ للكبد","1 مل/لتر","dt",0,"hepaton.jpg"],
+["بايتروكس بلس",3350,"شكارة 20 كجم (الطن: 180,000)","رابط سموم حيوي كإضافة علف","220 جم/طن علف","dt"]
+];
+const fl=document.getElementById("fl"),gr=document.getElementById("gr");let cur="all";
+function renderF(){fl.innerHTML="";[["all","الكل"],...Object.entries(CATS)].forEach(([k,l])=>{const b=document.createElement("button");b.className="chip";b.textContent=l;b.setAttribute("aria-pressed",String(cur===k));b.onclick=()=>{cur=k;renderF();renderG()};fl.appendChild(b)})}
+function renderG(){gr.innerHTML="";P.filter(p=>cur==="all"||p[5]===cur).forEach(p=>{const d=document.createElement("article");d.className="card";
+let w=null;if(p[7]){w=document.createElement("div");w.className="ph";const im=document.createElement("img");im.src=p[7];im.alt=p[0]+" — "+p[2];im.loading="lazy";im.onerror=()=>w.remove();w.append(im)}
+const h=document.createElement("h3");h.append(p[0]);if(p[6]){const s=document.createElement("span");s.className="imp";s.textContent="مستورد";h.append(s)}
+const q=document.createElement("p");q.textContent=p[3];
+const m=document.createElement("div");m.className="meta";const a=document.createElement("span");a.textContent="العبوة: "+p[2];const b=document.createElement("span");b.textContent=CATS[p[5]];m.append(a,b);
+const dz=document.createElement("p");dz.textContent="الجرعة: "+p[4];
+const pr=document.createElement("div");pr.className="pr";pr.textContent=f(p[1])+" جنيه";
+const bt=document.createElement("button");bt.className="btn o";bt.textContent="اطلب هذا المنتج";bt.onclick=()=>wa("أرغب في طلب المنتج: "+p[0]+" ("+p[2]+") بسعر "+f(p[1])+" جنيه.");
+if(w)d.append(w);d.append(h,q,dz,pr,m,bt);gr.appendChild(d)})}
+renderF();renderG();
+document.getElementById("fs").onclick=()=>{const g=i=>document.getElementById(i).value.trim();
+wa("طلب توريد من الموقع:\nالمزرعة/العيادة: "+g("fn")+"\nالهاتف: "+g("fp")+"\nالتفاصيل: "+g("fm"))};
+</script>
+</body>
+</html>
