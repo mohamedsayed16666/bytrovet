@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedsayed16666.github.io/bytrovet/sitemap.xml
