@@ -239,8 +239,8 @@ footer{padding:24px 0;background:var(--bg2);color:var(--mu);font-size:.9rem;text
 <div class="filters" id="fl" role="group" aria-label="فلترة حسب التصنيف"></div>
 <div class="grid" id="gr"></div>
 <p class="plans-note">الجرعات للاسترشاد وتُستخدم بإشراف الطبيب البيطري، مع الالتزام بفترة السحب المكتوبة على العبوة.</p>
-<div class="plans-cta"><span>تريد أسعار الأصناف؟ أرسل نوع نشاطك وعدد الطيور والمحافظة، وسنرسل لك قائمة الأسعار.</span>
-<button class="btn" data-wa="مرحباً، أرغب في الحصول على قائمة أسعار منتجات بايتروفيت.&#10;نوع النشاط (تسمين/بياض/عيادة/موزع): &#10;عدد الطيور: &#10;المحافظة: ">اطلب قائمة الأسعار</button></div>
+<div class="plans-cta"><span>تريد أسعار الأصناف؟ أرسل اسمك ورقم هاتفك ونوع نشاطك وعدد الطيور والمحافظة، وسنرسل لك قائمة الأسعار على واتساب.</span>
+<button class="btn" data-wa="مرحباً، أرغب في الحصول على قائمة أسعار منتجات بايتروفيت.&#10;الاسم: &#10;رقم الهاتف: &#10;نوع النشاط (تسمين/بياض/عيادة/موزع): &#10;عدد الطيور: &#10;المحافظة: ">اطلب قائمة الأسعار</button></div>
 </div></section>
 
 <section id="about"><div class="wrap about">
@@ -327,7 +327,7 @@ const mk=(t,x,c)=>{const e=document.createElement("div");e.className="blk"+(c?" 
 const us=mk("الفائدة والاستخدام",U[p[0]]);
 const dz=mk("الجرعة المناسبة",p[4],"dz");
 const m=document.createElement("div");m.className="meta";const a=document.createElement("span");a.textContent="العبوة: "+p[2];const b=document.createElement("span");b.textContent=CATS[p[5]];m.append(a,b);
-const bt=document.createElement("button");bt.className="btn o";bt.textContent="اطلب قائمة الأسعار";bt.onclick=()=>wa("أرغب في الحصول على قائمة الأسعار، ومهتم بالمنتج: "+p[0]+" ("+p[2]+").\nنوع النشاط (تسمين/بياض/عيادة/موزع): \nعدد الطيور: \nالمحافظة: ");
+const bt=document.createElement("button");bt.className="btn o";bt.textContent="اطلب قائمة الأسعار";bt.onclick=()=>wa("أرغب في الحصول على قائمة الأسعار، ومهتم بالمنتج: "+p[0]+" ("+p[2]+").\nالاسم: \nرقم الهاتف: \nنوع النشاط (تسمين/بياض/عيادة/موزع): \nعدد الطيور: \nالمحافظة: ");
 if(w)d.append(w);d.append(h,q,us,dz,m,bt);gr.appendChild(d)})}
 renderF();renderG();
 document.getElementById("fs").onclick=()=>{const g=i=>document.getElementById(i).value.trim();
