@@ -102,6 +102,24 @@ input[type=number]{width:100%;min-height:50px;font:700 1.3rem Cairo,Tajawal,syst
 .res .big b{font-size:2rem;color:var(--red)}
 .res .nt{display:block;border:0;color:var(--mu);font-size:.92rem;padding:0}
 @media(max-width:800px){.calc{grid-template-columns:1fr}}
+.rxg{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px;margin-top:12px}
+.rx{position:relative;background:var(--card);border:1px solid var(--bd);border-top:5px solid var(--red);border-radius:18px;padding:30px 22px 22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 26px rgba(15,23,42,.07)}
+.rx .no{position:absolute;top:-19px;inset-inline-end:20px;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800;border:3px solid var(--bg2)}
+.rx h3{font-size:1.25rem}
+.rx .tg{margin:-6px 0 0;color:var(--red);font-weight:700;font-size:.95rem}
+.rx ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rx li{display:flex;flex-direction:column;border-inline-start:3px solid var(--red);padding-inline-start:12px}
+.rx li b{font-size:1rem}
+.rx li span{color:var(--mu);font-size:.9rem;line-height:1.6}
+.rx .use{background:var(--bg2);border-radius:10px;padding:8px 12px;font-size:.92rem;font-weight:700;margin:0}
+.rx .goal{margin:0;color:var(--mu);font-size:.93rem}
+.rx .goal b{color:var(--red)}
+.rx .tot{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px dashed var(--bd);padding-top:12px}
+.rx .tot span{font-weight:700}
+.rx .tot b{font-size:1.7rem;color:var(--red);font-weight:800}
+.rx .btn{width:100%}
+@media(max-width:1000px){.rxg{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.rxg{grid-template-columns:1fr}}
 .panel{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:26px}
 label{font-weight:700;display:block;margin-bottom:8px}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
@@ -143,7 +161,7 @@ footer{padding:24px 0;background:var(--bg2);color:var(--mu);font-size:.9rem;text
 <span>بايتروفيت | Bytrovet<small>Veterinary Pharma · Poultry Solutions</small></span></a>
 <button class="burger" id="bg" aria-label="القائمة" aria-expanded="false">☰</button>
 <nav class="links" id="nv" aria-label="التنقل الرئيسي">
-<a href="#home">الرئيسية</a><a href="#box">كرتونة الدورة</a><a href="#catalog">دليل المنتجات</a><a href="#calc">حاسبة تكلفة الدورة</a><a href="#contact">الدعم الفني والتوريد</a></nav>
+<a href="#home">الرئيسية</a><a href="#box">كرتونة الدورة</a><a href="#catalog">دليل المنتجات</a><a href="#calc">حاسبة تكلفة الدورة</a><a href="#rx">الروشتات</a><a href="#contact">الدعم الفني والتوريد</a></nav>
 <a class="btn" href="#contact">اطلب توريد لمزرعتك</a>
 </div>
 </header>
@@ -233,7 +251,16 @@ footer{padding:24px 0;background:var(--bg2);color:var(--mu);font-size:.9rem;text
 <button class="btn" id="rw">إرسال هذا التقدير لطلب التوريد عبر واتساب</button></div>
 </div></div></section>
 
-<section class="flag" id="catalog"><div class="wrap">
+<section class="flag" id="rx"><div class="wrap">
+<h2>روشتات بايتروفيت: حلول متكاملة وليست منتجات منفردة</h2>
+<p class="sub">بروتوكولات علاجية ووقائية جاهزة تجمع الأصناف المتكاملة في طلبية واحدة، مع الجرعة وطريقة الاستخدام لكل مرحلة، بإشراف الطبيب البيطري.</p>
+<div class="rxg" id="rxg"></div>
+<p class="plans-note">الروشتات بروتوكولات استرشادية تُستخدم بإشراف الطبيب البيطري، مع الالتزام بفترة السحب المكتوبة على العبوة. سعر كل روشتة هو إجمالي أصنافها كاملة.</p>
+<div class="plans-cta"><span>ابعت عدد عنبرك وعمر القطيع دلوقتي على واتساب، وهنجهزلك الروشتة المناسبة فوراً.</span>
+<button class="btn" data-wa="مرحباً، أرغب في روشتة مناسبة لمزرعتي.&#10;الاسم: &#10;رقم الهاتف: &#10;نوع النشاط (تسمين/بياض/عيادة/موزع): &#10;عدد الطيور: &#10;عمر القطيع: &#10;المحافظة: ">اطلب الروشتة المناسبة</button></div>
+</div></section>
+
+<section id="catalog"><div class="wrap">
 <h2>دليل المنتجات</h2>
 <p class="sub">مرجع علمي مختصر لمنتجات بايتروفيت: فائدة كل منتج واستخدامه والجرعة المناسبة. أسعار الأصناف تُرسل عبر واتساب لمن يطلبها.</p>
 <div class="filters" id="fl" role="group" aria-label="فلترة حسب التصنيف"></div>
@@ -243,11 +270,11 @@ footer{padding:24px 0;background:var(--bg2);color:var(--mu);font-size:.9rem;text
 <button class="btn" data-wa="مرحباً، أرغب في الحصول على قائمة أسعار منتجات بايتروفيت.&#10;الاسم: &#10;رقم الهاتف: &#10;نوع النشاط (تسمين/بياض/عيادة/موزع): &#10;عدد الطيور: &#10;المحافظة: ">اطلب قائمة الأسعار</button></div>
 </div></section>
 
-<section id="about"><div class="wrap about">
+<section class="flag" id="about"><div class="wrap about">
 <h2>عن بايتروفيت: أدوية بيطرية للدواجن في مصر</h2>
 <p class="sub">حلول دوائية لمزارع التسمين والبياض التجارية.</p>
 <p>بايتروفيت شركة أدوية بيطرية مصرية متخصصة في أدوية الدواجن لمزارع التسمين والبياض التجارية. نقدّم تركيبات دوائية عالية النقاء والذوبانية، تشمل المضادات الحيوية ومضادات الكوكسيديا والمضادات الفيروسية العشبية ومنشطات المناعة والفيتامينات ومنشطات الكبد ورابطات السموم.</p>
-<p>نقدّم برنامجين لكرتونة الدورة، تكفي الكرتونة 1000 كتكوت لدورة كاملة من عمر يوم وحتى البيع، ويمكن حساب عدد الكراتين حسب عدد الكتاكيت: برنامجاً أساسياً بـ 5,400 جنيه، وبرنامجاً شاملاً بـ 8,700 جنيه يضيف روافع المناعة ومنتجات تحسين التحويل والأوزان، لتعرف تكلفة دورة التسمين مسبقاً. ونوفّر توريداً مباشراً للمزارع والعيادات البيطرية في مصر، مع دعم فني بيطري متخصص.</p>
+<p>نقدّم روشتات علاجية ووقائية متكاملة تجمع عدة أصناف في طلبية واحدة، ونقدّم برنامجين لكرتونة الدورة، تكفي الكرتونة 1000 كتكوت لدورة كاملة من عمر يوم وحتى البيع، ويمكن حساب عدد الكراتين حسب عدد الكتاكيت: برنامجاً أساسياً بـ 5,400 جنيه، وبرنامجاً شاملاً بـ 8,700 جنيه يضيف روافع المناعة ومنتجات تحسين التحويل والأوزان، لتعرف تكلفة دورة التسمين مسبقاً. ونوفّر توريداً مباشراً للمزارع والعيادات البيطرية في مصر، مع دعم فني بيطري متخصص.</p>
 </div></section>
 <section class="contact" id="contact"><div class="wrap">
 <h2>الدعم الفني والتوريد</h2>
@@ -330,6 +357,20 @@ const m=document.createElement("div");m.className="meta";const a=document.create
 const bt=document.createElement("button");bt.className="btn o";bt.textContent="اطلب قائمة الأسعار";bt.onclick=()=>wa("أرغب في الحصول على قائمة الأسعار، ومهتم بالمنتج: "+p[0]+" ("+p[2]+").\nالاسم: \nرقم الهاتف: \nنوع النشاط (تسمين/بياض/عيادة/موزع): \nعدد الطيور: \nالمحافظة: ");
 if(w)d.append(w);d.append(h,q,us,dz,m,bt);gr.appendChild(d)})}
 renderF();renderG();
+const RX=[{"t": "روشتة الاستقبال", "s": "الأسبوع الأول — التأسيس الصحيح", "i": [["إنروفلوكس", "1 سم/لتر — أول 3 أيام (12 ساعة يومياً)"], ["ماكس تروفي", "0.5–1 جم/لتر — ثاني 3 أيام بعد المضاد الحيوي (12 ساعة يومياً)"], ["فيتامين أد3هـ", "0.5 مل/لتر — بالتناوب مع ماكس تروفي (12 ساعة يومياً)"], ["باتروفوس", "1 مل/لتر — بالتناوب مع ماكس تروفي (12 ساعة يومياً)"]], "u": "ماكس تروفي بعد المضاد الحيوي لإعادة بناء الميكروبيوم الصحي وتحسين الهضم، وأد3هـ مع باتروفوس لتأسيس العظام والحيوية.", "g": "بداية نظيفة، هضم سليم، وعظم قوي في الأسبوع الأول لضمان تجانس ووزن الدورة.", "p": 2290}, {"t": "روشتة تعظيم كفاءة التحصينات", "s": "دعم المناعة بعد اللقاحات", "i": [["ليمفوبان", "1 مل/لتر — 12 ساعة لمدة 3 أيام"], ["هـ. سيلين", "1 مل/لتر — 12 ساعة لمدة 3 أيام"]], "u": "يُعطى الصنفان معاً (1 سم من كل صنف على اللتر) لمدة 12 ساعة قبل وبعد التحصين.", "g": "تحفيز أعلى استجابة مناعية ورفع الأجسام المضادة وتقليل إجهاد ما بعد التحصين.", "p": 2190}, {"t": "روشتة التنفسي المعقد", "s": "السيطرة المزدوجة + توسيع الشعب", "i": [["تلمي بالم", "0.5 مل/لتر — 12 ساعة لمدة 3 إلى 5 أيام"], ["فوسفوسين", "0.5–1 جم/لتر — 12 ساعة لمدة 3 إلى 5 أيام"], ["منتو برايت", "0.5 مل/لتر — 12 ساعة لمدة 3 إلى 5 أيام"]], "u": "", "g": "السيطرة على الميكوبلازما والعدوى التنفسية المركبة وتهدئة الشعب الهوائية لتسهيل التنفس والحفاظ على السحب.", "p": 1920}, {"t": "روشتة الدعم الفيروسي والمناعي", "s": "دعم مزدوج أثناء التحديات الفيروسية", "i": [["أفيرال هيرب (500 مل)", "0.25–0.5 مل/لتر — 12 ساعة لمدة 3 إلى 5 أيام"], ["ليمفوبان", "1 مل/لتر — 12 ساعة لمدة 3 إلى 5 أيام"]], "u": "يُنزل الصنفان معاً (أفيرال هيرب + ليمفوبان) في نفس السقوة لمدة 12 ساعة.", "g": "دعم مزدوج أثناء التحديات الفيروسية لتخفيف حدة الأعراض والحد من الإصابات الثانوية وخسائر النافق.", "p": 3150}, {"t": "روشتة تنظيف السموم والكبد والكلى", "s": "ضبط المصنع", "i": [["باروديكس", "0.5–1 مل/لتر — 12 ساعة لمدة 3 أيام"], ["رينوبيور", "1 جم/لتر — 12 ساعة لمدة 3 أيام"], ["هيباتون", "1 مل/لتر — 12 ساعة لمدة 3 أيام"]], "u": "", "g": "سحب السموم الفطرية، تنشيط خلايا الكبد، وغسيل الكلى وإزالة الأملاح والترسبات بعد الكورسات الدوائية أو تغير العلف.", "p": 1960}, {"t": "روشتة دعم التحويل والأوزان", "s": "التسريع الإنتاجي", "i": [["ماكس تروفي", "0.5–1 جم/لتر — 12 ساعة لمدة 3 إلى 5 أيام"], ["أمينو فورت", "1 مل/لتر — 12 ساعة لمدة 3 إلى 5 أيام"]], "u": "يُنزل الصنفان معاً (ماكس تروفي + أمينو فورت) في نفس السقوة لمدة 12 ساعة.", "g": "تحسين معامل التحويل الغذائي (FCR) وفتح الشهية ورفع متوسط الأوزان وتجانس القطيع قبل البيع.", "p": 1580}];
+function renderRX(){const g=document.getElementById("rxg");RX.forEach((r,n)=>{const d=document.createElement("article");d.className="rx";
+const no=document.createElement("span");no.className="no";no.textContent=String(n+1);
+const h=document.createElement("h3");h.textContent=r.t;const tg=document.createElement("p");tg.className="tg";tg.textContent=r.s;
+const ul=document.createElement("ul");r.i.forEach(x=>{const li=document.createElement("li");const b=document.createElement("b");b.textContent=x[0];const sp=document.createElement("span");sp.textContent=x[1];li.append(b,sp);ul.append(li)});
+d.append(no,h,tg,ul);
+if(r.u){const u=document.createElement("p");u.className="use";u.textContent="طريقة الاستخدام: "+r.u;d.append(u)}
+const go=document.createElement("p");go.className="goal";const gb=document.createElement("b");gb.textContent="الهدف: ";go.append(gb,r.g);d.append(go);
+const t=document.createElement("div");t.className="tot";const ts=document.createElement("span");ts.textContent="سعر الروشتة كاملة";const tb=document.createElement("b");tb.textContent=f(r.p)+" جنيه";t.append(ts,tb);d.append(t);
+const bt=document.createElement("button");bt.className="btn";bt.textContent="اطلب هذه الروشتة";
+bt.onclick=()=>wa("أرغب في طلب "+r.t+" ("+r.s+") بسعر "+f(r.p)+" جنيه، وتشمل: "+r.i.map(x=>x[0]).join("، ")+".\nالاسم: \nرقم الهاتف: \nنوع النشاط (تسمين/بياض/عيادة/موزع): \nعدد الطيور: \nعمر القطيع: \nالمحافظة: ");
+d.append(bt);g.append(d)})}
+renderRX();
+
 document.getElementById("fs").onclick=()=>{const g=i=>document.getElementById(i).value.trim();
 wa("طلب توريد من الموقع:\nالمزرعة/العيادة: "+g("fn")+"\nالهاتف: "+g("fp")+"\nالتفاصيل: "+g("fm"))};
 </script>
